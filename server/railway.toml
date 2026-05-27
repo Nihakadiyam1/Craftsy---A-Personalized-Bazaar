@@ -1,0 +1,13 @@
+[build]
+builder = "nixpacks"
+buildCommand = "npm run build"
+
+[deploy]
+startCommand = "npm run start"
+numReplicas = 1
+restartPolicyMaxRetries = 3
+
+[[services]]
+name = "craftsy-api"
+buildCommand = "npm install && npm run build"
+startCommand = "npm start"

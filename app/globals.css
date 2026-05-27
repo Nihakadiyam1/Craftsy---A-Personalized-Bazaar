@@ -1,0 +1,640 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+    --radius: 0.5rem;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+    --chart-1: 220 70% 50%;
+    --chart-2: 160 60% 45%;
+    --chart-3: 30 80% 55%;
+    --chart-4: 280 65% 60%;
+    --chart-5: 340 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Blue Color Palette for Craftsy */
+.text-sky-50 {
+  color: #f0f9ff;
+}
+.text-sky-100 {
+  color: #e0f2fe;
+}
+.text-sky-200 {
+  color: #bae6fd;
+}
+.text-sky-300 {
+  color: #7dd3fc;
+}
+.text-sky-400 {
+  color: #38bdf8;
+}
+.text-sky-500 {
+  color: #0ea5e9;
+}
+.text-sky-600 {
+  color: #0284c7;
+}
+.text-sky-700 {
+  color: #0369a1;
+}
+.text-sky-800 {
+  color: #075985;
+}
+.text-sky-900 {
+  color: #0c4a6e;
+}
+
+.bg-sky-50 {
+  background-color: #f0f9ff;
+}
+.bg-sky-100 {
+  background-color: #e0f2fe;
+}
+.bg-sky-200 {
+  background-color: #bae6fd;
+}
+.bg-sky-300 {
+  background-color: #7dd3fc;
+}
+.bg-sky-400 {
+  background-color: #38bdf8;
+}
+.bg-sky-500 {
+  background-color: #0ea5e9;
+}
+.bg-sky-600 {
+  background-color: #0284c7;
+}
+.bg-sky-700 {
+  background-color: #0369a1;
+}
+.bg-sky-800 {
+  background-color: #075985;
+}
+.bg-sky-900 {
+  background-color: #0c4a6e;
+}
+
+.text-blue-50 {
+  color: #eff6ff;
+}
+.text-blue-100 {
+  color: #dbeafe;
+}
+.text-blue-200 {
+  color: #bfdbfe;
+}
+.text-blue-300 {
+  color: #93c5fd;
+}
+.text-blue-400 {
+  color: #60a5fa;
+}
+.text-blue-500 {
+  color: #3b82f6;
+}
+.text-blue-600 {
+  color: #2563eb;
+}
+.text-blue-700 {
+  color: #1d4ed8;
+}
+.text-blue-800 {
+  color: #1e40af;
+}
+.text-blue-900 {
+  color: #1e3a8a;
+}
+
+.bg-blue-50 {
+  background-color: #eff6ff;
+}
+.bg-blue-100 {
+  background-color: #dbeafe;
+}
+.bg-blue-200 {
+  background-color: #bfdbfe;
+}
+.bg-blue-300 {
+  background-color: #93c5fd;
+}
+.bg-blue-400 {
+  background-color: #60a5fa;
+}
+.bg-blue-500 {
+  background-color: #3b82f6;
+}
+.bg-blue-600 {
+  background-color: #2563eb;
+}
+.bg-blue-700 {
+  background-color: #1d4ed8;
+}
+.bg-blue-800 {
+  background-color: #1e40af;
+}
+.bg-blue-900 {
+  background-color: #1e3a8a;
+}
+
+.text-indigo-50 {
+  color: #eef2ff;
+}
+.text-indigo-100 {
+  color: #e0e7ff;
+}
+.text-indigo-200 {
+  color: #c7d2fe;
+}
+.text-indigo-300 {
+  color: #a5b4fc;
+}
+.text-indigo-400 {
+  color: #818cf8;
+}
+.text-indigo-500 {
+  color: #6366f1;
+}
+.text-indigo-600 {
+  color: #4f46e5;
+}
+.text-indigo-700 {
+  color: #4338ca;
+}
+.text-indigo-800 {
+  color: #3730a3;
+}
+.text-indigo-900 {
+  color: #312e81;
+}
+
+.bg-indigo-50 {
+  background-color: #eef2ff;
+}
+.bg-indigo-100 {
+  background-color: #e0e7ff;
+}
+.bg-indigo-200 {
+  background-color: #c7d2fe;
+}
+.bg-indigo-300 {
+  background-color: #a5b4fc;
+}
+.bg-indigo-400 {
+  background-color: #818cf8;
+}
+.bg-indigo-500 {
+  background-color: #6366f1;
+}
+.bg-indigo-600 {
+  background-color: #4f46e5;
+}
+.bg-indigo-700 {
+  background-color: #4338ca;
+}
+.bg-indigo-800 {
+  background-color: #3730a3;
+}
+.bg-indigo-900 {
+  background-color: #312e81;
+}
+
+.text-cyan-50 {
+  color: #ecfeff;
+}
+.text-cyan-100 {
+  color: #cffafe;
+}
+.text-cyan-200 {
+  color: #a5f3fc;
+}
+.text-cyan-300 {
+  color: #67e8f9;
+}
+.text-cyan-400 {
+  color: #22d3ee;
+}
+.text-cyan-500 {
+  color: #06b6d4;
+}
+.text-cyan-600 {
+  color: #0891b2;
+}
+.text-cyan-700 {
+  color: #0e7490;
+}
+.text-cyan-800 {
+  color: #155e75;
+}
+.text-cyan-900 {
+  color: #164e63;
+}
+
+.bg-cyan-50 {
+  background-color: #ecfeff;
+}
+.bg-cyan-100 {
+  background-color: #cffafe;
+}
+.bg-cyan-200 {
+  background-color: #a5f3fc;
+}
+.bg-cyan-300 {
+  background-color: #67e8f9;
+}
+.bg-cyan-400 {
+  background-color: #22d3ee;
+}
+.bg-cyan-500 {
+  background-color: #06b6d4;
+}
+.bg-cyan-600 {
+  background-color: #0891b2;
+}
+.bg-cyan-700 {
+  background-color: #0e7490;
+}
+.bg-cyan-800 {
+  background-color: #155e75;
+}
+.bg-cyan-900 {
+  background-color: #164e63;
+}
+
+/* Gradient backgrounds for blue theme */
+.bg-craft-blue {
+  background: linear-gradient(135deg, #3b82f6 0%, #0ea5e9 25%, #06b6d4 50%, #6366f1 75%, #2563eb 100%);
+}
+
+.bg-craft-ocean {
+  background: linear-gradient(135deg, #0ea5e9 0%, #06b6d4 50%, #3b82f6 100%);
+}
+
+.bg-craft-sky {
+  background: linear-gradient(135deg, #38bdf8 0%, #60a5fa 50%, #818cf8 100%);
+}
+
+.bg-craft-deep {
+  background: linear-gradient(135deg, #1e40af 0%, #1d4ed8 50%, #4338ca 100%);
+}
+
+.bg-craft-light {
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 25%, #dbeafe 75%, #eff6ff 100%);
+}
+
+/* Blue pattern backgrounds */
+.craft-pattern-dots {
+  background-image: radial-gradient(circle, #93c5fd 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.craft-pattern-waves {
+  background-image: repeating-linear-gradient(
+    45deg,
+    transparent,
+    transparent 10px,
+    rgba(147, 197, 253, 0.1) 10px,
+    rgba(147, 197, 253, 0.1) 20px
+  );
+}
+
+/* Blue shadows */
+.shadow-sky {
+  box-shadow: 0 10px 25px -5px rgba(14, 165, 233, 0.3);
+}
+.shadow-blue {
+  box-shadow: 0 10px 25px -5px rgba(59, 130, 246, 0.3);
+}
+.shadow-indigo {
+  box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.3);
+}
+.shadow-cyan {
+  box-shadow: 0 10px 25px -5px rgba(6, 182, 212, 0.3);
+}
+
+/* Hover effects */
+.hover\:shadow-sky:hover {
+  box-shadow: 0 20px 40px -10px rgba(14, 165, 233, 0.4);
+}
+.hover\:shadow-blue:hover {
+  box-shadow: 0 20px 40px -10px rgba(59, 130, 246, 0.4);
+}
+.hover\:shadow-indigo:hover {
+  box-shadow: 0 20px 40px -10px rgba(99, 102, 241, 0.4);
+}
+.hover\:shadow-cyan:hover {
+  box-shadow: 0 20px 40px -10px rgba(6, 182, 212, 0.4);
+}
+
+/* Blue gradient text effects */
+.text-gradient-blue {
+  background: linear-gradient(135deg, #3b82f6, #0ea5e9, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-ocean {
+  background: linear-gradient(135deg, #0ea5e9, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-sky {
+  background: linear-gradient(135deg, #38bdf8, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.text-gradient-deep {
+  background: linear-gradient(135deg, #1e40af, #4338ca);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Border colors */
+.border-sky-200 {
+  border-color: #bae6fd;
+}
+.border-sky-300 {
+  border-color: #7dd3fc;
+}
+.border-blue-200 {
+  border-color: #bfdbfe;
+}
+.border-blue-300 {
+  border-color: #93c5fd;
+}
+.border-indigo-200 {
+  border-color: #c7d2fe;
+}
+.border-indigo-300 {
+  border-color: #a5b4fc;
+}
+
+/* Hover states */
+.hover\:bg-sky-100:hover {
+  background-color: #e0f2fe;
+}
+.hover\:bg-sky-200:hover {
+  background-color: #bae6fd;
+}
+.hover\:bg-blue-100:hover {
+  background-color: #dbeafe;
+}
+.hover\:bg-blue-200:hover {
+  background-color: #bfdbfe;
+}
+.hover\:text-sky-700:hover {
+  color: #0369a1;
+}
+.hover\:text-blue-700:hover {
+  color: #1d4ed8;
+}
+.hover\:text-indigo-700:hover {
+  color: #4338ca;
+}
+
+/* Gradient from/to classes */
+.from-sky-50 {
+  --tw-gradient-from: #f0f9ff;
+}
+.from-sky-100 {
+  --tw-gradient-from: #e0f2fe;
+}
+.from-sky-400 {
+  --tw-gradient-from: #38bdf8;
+}
+.from-sky-500 {
+  --tw-gradient-from: #0ea5e9;
+}
+.from-sky-600 {
+  --tw-gradient-from: #0284c7;
+}
+
+.to-sky-100 {
+  --tw-gradient-to: #e0f2fe;
+}
+.to-sky-200 {
+  --tw-gradient-to: #bae6fd;
+}
+.to-sky-500 {
+  --tw-gradient-to: #0ea5e9;
+}
+.to-sky-600 {
+  --tw-gradient-to: #0284c7;
+}
+
+.from-blue-50 {
+  --tw-gradient-from: #eff6ff;
+}
+.from-blue-100 {
+  --tw-gradient-from: #dbeafe;
+}
+.from-blue-400 {
+  --tw-gradient-from: #60a5fa;
+}
+.from-blue-500 {
+  --tw-gradient-from: #3b82f6;
+}
+.from-blue-600 {
+  --tw-gradient-from: #2563eb;
+}
+
+.to-blue-100 {
+  --tw-gradient-to: #dbeafe;
+}
+.to-blue-200 {
+  --tw-gradient-to: #bfdbfe;
+}
+.to-blue-500 {
+  --tw-gradient-to: #3b82f6;
+}
+.to-blue-600 {
+  --tw-gradient-to: #2563eb;
+}
+
+.from-indigo-50 {
+  --tw-gradient-from: #eef2ff;
+}
+.from-indigo-100 {
+  --tw-gradient-from: #e0e7ff;
+}
+.from-indigo-500 {
+  --tw-gradient-from: #6366f1;
+}
+.from-indigo-600 {
+  --tw-gradient-from: #4f46e5;
+}
+
+.to-indigo-100 {
+  --tw-gradient-to: #e0e7ff;
+}
+.to-indigo-200 {
+  --tw-gradient-to: #c7d2fe;
+}
+.to-indigo-500 {
+  --tw-gradient-to: #6366f1;
+}
+.to-indigo-600 {
+  --tw-gradient-to: #4f46e5;
+}
+
+.from-cyan-50 {
+  --tw-gradient-from: #ecfeff;
+}
+.from-cyan-100 {
+  --tw-gradient-from: #cffafe;
+}
+.from-cyan-400 {
+  --tw-gradient-from: #22d3ee;
+}
+.from-cyan-500 {
+  --tw-gradient-from: #06b6d4;
+}
+
+.to-cyan-100 {
+  --tw-gradient-to: #cffafe;
+}
+.to-cyan-200 {
+  --tw-gradient-to: #a5f3fc;
+}
+.to-cyan-500 {
+  --tw-gradient-to: #06b6d4;
+}
+
+/* Animated gradient backgrounds */
+@keyframes blueGradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.animate-blue-gradient {
+  background-size: 200% 200%;
+  animation: blueGradientShift 6s ease infinite;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+/* Blue floating animation */
+@keyframes blueFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-blue-float {
+  animation: blueFloat 3s ease-in-out infinite;
+}
+
+/* Focus styles for accessibility */
+.focus\:ring-blue-500:focus {
+  --tw-ring-color: #3b82f6;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #eff6ff;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #93c5fd;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #60a5fa;
+}
